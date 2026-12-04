@@ -1,5 +1,7 @@
 # Threat-IP Blocklist Importer
 
+[![Listed on ValtersIT IT Projects](https://www.valtersit.com/it-projects/badge.svg)](https://www.valtersit.com/it-projects/)
+
 Auto-import a live malicious-IP blocklist into nftables, ipset, fail2ban,
 pfSense and MikroTik RouterOS. Open source, privacy-first — powered by the
 ValtersIT Threat-IP feed (`GET /api/v1/ip/feed`, Standard plan and above).
